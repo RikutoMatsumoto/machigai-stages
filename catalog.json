@@ -30,8 +30,8 @@
       "min_app": "1.0.0",
       "schema": 1,
       "hidden": false,
-      "rev": 1,
-      "size": 255564,
+      "rev": 2,
+      "size": 253314,
       "files": {
         "base.webp": "e235f20c78604167979acfec9426e43493f11416d1d655c7a7e1bc2f79cfd2fb",
         "p1.webp": "0cd4afc7add8e0ddfb149b7e6a0afb9a9e98084370d31989059f201fb600405a",
@@ -41,8 +41,8 @@
         "p5.webp": "88031b96004e888173d1b210e4ae51a75d2d49749a5021226d81ab3d69ca156f",
         "p6.webp": "9df654bbed2dbe26d8c95cf70a2c5faab3a22d0b5ff1f6fba0d69b91f8f2405e",
         "p7.webp": "4ea55ada5a7146bdc222ef4c32594e97969ccfedec71ab9a70743266d3250d37",
-        "p8.webp": "0ee75088e9b4c8034850ddf01e450347b12be7f094156d06fb85dcd8959fba12",
-        "stage.json": "5d2119f252f25fbadfc0f1622e6199c2f6dcc81e4baeb7e1dc23b8ca55b127ab"
+        "p8.webp": "3b6cc4b174b3527b752d5264d4d8866686e907b44b6cb82e358905be1441292f",
+        "stage.json": "a8fb01720e83a2bf054dcc925a7f8178cd3a7a645573bdaf99bba8f38eb7b422"
       }
     },
     {
@@ -166,19 +166,19 @@
       "min_app": "1.0.0",
       "schema": 1,
       "hidden": false,
-      "rev": 1,
-      "size": 308068,
+      "rev": 2,
+      "size": 302672,
       "files": {
         "base.webp": "b924726f41b908aaa3beb36c039804035def6982e868b46896cc05622b203cac",
         "p1.webp": "496b4182e024107bbef1eb6e85497065270939b7cc9f9ea2516cccd42284595b",
         "p2.webp": "a63af405f958c5a2fd567491fc88ba5f3099c694ea21bbbb6182cf1ad3c16a87",
         "p3.webp": "68e58d2109a78a3e7ff06819be9f208cdc1b70f6ee2eca1748624dd33e282520",
         "p4.webp": "5ffa1f45aaa212bbb6c1a8f661a9193c2df11a915ccd245c3ee402a714577516",
-        "p5.webp": "b532f7f494c0d27823f974653a9993e72b96c1bf9bd373547b138e946456c9d3",
+        "p5.webp": "d606902244cb960ccf0f839693c62cbc62d773f7c280c269b9132510deef0938",
         "p6.webp": "609071995ad064e127a9c30dc165201df467e4ecd42c22b4ab88545337955516",
         "p7.webp": "3b350b93cfd24e537b36d31f50e8617a3ceddfad22ce4fe87d7c04784c55acb0",
         "p8.webp": "15cdddbcb8c6dca41f53571476f5bc8f4c624ec029ffa3c45911c24b9d1a633c",
-        "stage.json": "ebf0fb5bcb75e9289b8613a74ff7082069461892ed74c55213a17746bf3d001b"
+        "stage.json": "df0fe69d545f3c4324305474c735103e8985eb7ba9ae5b7eeec10d20555ae29d"
       }
     },
     {
@@ -364,11 +364,11 @@
       "min_app": "1.0.0",
       "schema": 1,
       "hidden": false,
-      "rev": 1,
-      "size": 262657,
+      "rev": 2,
+      "size": 262674,
       "files": {
         "base.webp": "88963ad51183fc1e6afa99578b841464f7a27f960aa626335f3989207605e24c",
-        "p1.webp": "b69433684c50f2ee82b136ff6cba00cd9659d0ad5b56666b055e3a8fa6751a65",
+        "p1.webp": "bd88fc7890b6856484b21fa86596f1c3fc79cd89f3a741d930297c67f3282e59",
         "p2.webp": "8d617954184f38a1ac75a36bf8e19e56fba9939c5c5cabe5e810278047ba024d",
         "p3.webp": "ea1b253601ca19a29eb2956a2eef87e813f2a830a107d30989cdbf485c6eb27a",
         "p4.webp": "548330513ca6040fcc5d68f904853f7b973c150a2012add3759b41190c9e5972",
@@ -376,7 +376,7 @@
         "p6.webp": "76759b376d5c7a3279998ba507ee2cde1d782ea48061535bc20c970e2067b03c",
         "p7.webp": "ac2386c954aae0bb5e01302180d8640577ba15d49b033d4b713c21ae219fd31b",
         "p8.webp": "a6e361ba277e49ca174316a60cc0e36bd1f08e5a035fad11da755740df280831",
-        "stage.json": "26341adda21bbe7019512b9c64fa970cea447afeb72c5b118ff407e08045d98f"
+        "stage.json": "6c723c22ec033f716d73e32ee051a7f5ae818887f8d472a234c19f0f0f9515f4"
       }
     },
     {
